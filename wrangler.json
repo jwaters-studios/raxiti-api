@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "raxiti-api",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "22e06820-029b-4f78-b833-2dd5c6147d24",
+			"database_name": "Raxiti"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
